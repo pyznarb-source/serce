@@ -52,13 +52,13 @@ function createHeart() {
     const baseScale = Math.min(window.innerWidth, window.innerHeight) / 32;
 
     const hearts = [
-        { scale: 1.15, amount: 220, fontSize: 15, ordered: false },
-        { scale: 1.00, amount: 155, fontSize: 13.5, ordered: false },
-        { scale: 0.85, amount: 135, fontSize: 12.5, ordered: false },
-        { scale: 0.70, amount: 95, fontSize: 11.5, ordered: false },
-        { scale: 0.55, amount: 75, fontSize: 10.5, ordered: false },
-        { scale: 0.40, amount: 60, fontSize: 10.5, ordered: false },
-        { scale: 0.25, amount: 45, fontSize: 10.5, ordered: false }
+        { scale: 1.10, amount: 220, fontSize: 15, ordered: false },
+        { scale: 0.95, amount: 155, fontSize: 13.5, ordered: false },
+        { scale: 0.80, amount: 135, fontSize: 12.5, ordered: false },
+        { scale: 0.65, amount: 95, fontSize: 11.5, ordered: false },
+        { scale: 0.50, amount: 75, fontSize: 10.5, ordered: false },
+        { scale: 0.35, amount: 60, fontSize: 10.5, ordered: false },
+        { scale: 0.20, amount: 45, fontSize: 10.5, ordered: false }
     ];
 
     hearts.forEach((heart, heartIndex) => {
